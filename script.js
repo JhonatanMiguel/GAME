@@ -14,7 +14,7 @@ const jogos = [
     ["Team Fortress 2", "Ação", 440, "Escolha sua classe e participe de batalhas em equipe."],
     ["Portal 2", "Aventura", 620, "Resolva desafios usando portais e raciocínio lógico."],
     ["Left 4 Dead 2", "Ação", 550, "Trabalhe em equipe para superar desafios em um mundo pós-apocalíptico."],
-    ["Hogwarts Legacy", "Aventura", 990080, "Explore o mundo mágico de Hogwarts e descubra seus segredos."],
+    ["Hogwarts Legacy", "Aventura", 990080, "Explore o mundo mágico de Hogwarts."],
     ["Monster Hunter World", "Ação", 582010, "Explore ambientes incríveis e enfrente criaturas gigantes."],
     ["PUBG", "Ação", 578080, "Participe de partidas de sobrevivência em um grande mapa."],
     ["Warframe", "Ação", 230410, "Explore o universo futurista em missões cooperativas."],
